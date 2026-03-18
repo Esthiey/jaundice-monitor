@@ -1,0 +1,7 @@
+streamlit
+sqlite3
+matplotlib
+numpy
+pandas
+plotly
+scikit-learnhashlib
