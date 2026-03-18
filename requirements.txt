@@ -1,7 +1,6 @@
 streamlit
-sqlite3
+plotly
 matplotlib
 numpy
+scikit-learn
 pandas
-plotly
-scikit-learnhashlib
